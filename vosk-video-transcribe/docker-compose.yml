@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  transcriber:
+    build: .
+    image: vosk-transcriber:latest
+    command: ["node", "src/index-stream.js", "/data/input.mp4"]
+    volumes:
+      - ./model:/models:ro
+      - ./videos:/data:ro
+      - ./output:/output
+    environment:
+      - MODEL_PATH=/models
+    tty: true

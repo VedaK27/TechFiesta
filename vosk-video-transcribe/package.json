@@ -1,0 +1,14 @@
+{
+  "name": "vosk-video-transcribe",
+  "version": "1.0.0",
+  "description": "Video to text using Vosk in Node.js",
+  "main": "src/index-stream.js",
+  "scripts": {
+    "start:stream": "node src/index-stream.js",
+    "start:file": "node src/index-file.js"
+  },
+  "dependencies": {
+    
+    "wav": "^1.0.2"
+  }
+}
